@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exploradores de la Naturaleza | Inicio</title>
+    <link rel="stylesheet" href="styles/global.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">🌿 Exploradores de la Naturaleza</a>
+            </div>
+            <div class="menu-icon" id="menuIcon">
+                ☰
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="acerca.html">Acerca de</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Hero con presentación -->
+        <section class="hero">
+            <h1>🌍 Exploradores de la Naturaleza</h1>
+            <p>Conectando personas con la biodiversidad de nuestro planeta</p>
+        </section>
+
+        <!-- Introducción a ecosistemas -->
+        <section class="intro-ecosistemas">
+            <h2>🌱 ¿Qué son los ecosistemas?</h2>
+            <p>Un <strong>ecosistema</strong> es una comunidad de seres vivos (plantas, animales, microorganismos) que interactúan entre sí y con el medio físico que los rodea (agua, suelo, aire).</p>
+            <p>Los ecosistemas pueden ser tan pequeños como un charco o tan grandes como un océano. Todos ellos mantienen un equilibrio frágil que debemos proteger.</p>
+            <ul>
+                <li>🌳 <strong>Ecosistemas terrestres:</strong> bosques, desiertos, selvas, praderas</li>
+                <li>💧 <strong>Ecosistemas acuáticos:</strong> ríos, lagos, océanos, humedales</li>
+                <li>🏔️ <strong>Ecosistemas mixtos:</strong> manglares, costas, estuarios</li>
+            </ul>
+        </section>
+
+        <!-- Sección de biodiversidad -->
+        <section class="biodiversidad">
+            <h2>🐾 La biodiversidad es vida</h2>
+            <p>La biodiversidad es la variedad de todas las formas de vida en la Tierra. Incluye millones de especies de animales, plantas, hongos y microorganismos, así como los ecosistemas que forman.</p>
+            <div class="grid-bio">
+                <div class="bio-item">
+                    <div class="icon">🐘</div>
+                    <h3>Especies</h3>
+                    <p>Se estiman 8.7 millones de especies en el planeta</p>
+                </div>
+                <div class="bio-item">
+                    <div class="icon">🌿</div>
+                    <h3>Ecosistemas</h3>
+                    <p>Cada uno alberga vida única y adaptaciones especiales</p>
+                </div>
+                <div class="bio-item">
+                    <div class="icon">🧬</div>
+                    <h3>Genética</h3>
+                    <p>La variedad genética permite la adaptación y supervivencia</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>🍃 © 2026 Exploradores de la Naturaleza - Protegiendo la vida en la Tierra</p>
+    </footer>
+
+    <script>
+        const menuIcon = document.getElementById('menuIcon');
+        const navLinks = document.getElementById('navLinks');
+
+        menuIcon.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
