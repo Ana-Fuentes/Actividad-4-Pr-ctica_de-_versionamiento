@@ -8,41 +8,49 @@
 </head>
 <body>
 
-    <header>
-        <nav>
-            <a href="index.html">Inicio</a> | 
-            <a href="acerca.html">Acerca de</a> | 
-            <a href="galeria.html" class="active">Galería</a> | 
-            <a href="contacto.html">Contacto</a>
-        </nav>
-        <h1>Animales en Peligro de Extinción</h1>
-        <p>Conoce y protege a las especies que más nos necesitan</p>
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">🌿 Exploradores de la Naturaleza</a>
+            </div>
+            <div class="menu-icon">☰</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="acerca.html">Acerca de</a></li>
+                <li><a href="galeria.html" style="border-bottom: 2px solid #FFB74D;">Galería</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
     </header>
 
-    <main class="contenedor-galeria">
-        <section class="tarjeta-especie">
-            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=600" alt="Vaquita Marina">
-            <h2>1. Vaquita Marina</h2>
-            <p class="descripcion-educativa">
-                Es el cetáceo más pequeño del mundo y el más amenazado. Habita exclusivamente en el Alto Golfo de California en México. Su principal amenaza son las redes de enmalle utilizadas para la pesca ilegal de totoaba, en las cuales quedan atrapadas incidentalmente. Su población es críticamente baja.
-            </p>
+    <main class="container">
+        <section class="hero">
+            <h1>Animales en Peligro de Extinción</h1>
+            <p>Conoce y ayuda a proteger a las especies más vulnerables que habitan en nuestros ecosistemas.</p>
         </section>
 
-        <section class="tarjeta-especie">
-            <img src="https://images.unsplash.com/photo-1602491453631-e2a5ad90a131?q=80&w=600" alt="Tigre de Sumatra">
-            <h2>2. Tigre de Sumatra</h2>
-            <p class="descripcion-educativa">
-                Esta subespecie de tigre sobrevive únicamente en la isla indonesia de Sumatra. Se encuentra en peligro crítico debido a la pérdida acelerada de su hábitat natural por la deforestación para plantaciones de aceite de palma, sumado a la fuerte presión de la caza furtiva.
-            </p>
-        </section>
+        <div class="galeria-grid">
+            <article class="animal-card">
+                <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=600" alt="Vaquita Marina">
+                <h3>Vaquita Marina</h3>
+                <p class="estado">Estado: En Peligro Crítico</p>
+                <p>Es el cetáceo más pequeño del mundo. Habita exclusivamente en el Alto Golfo de California en México. Su principal amenaza son las redes de pesca ilegal.</p>
+            </article>
 
-        <section class="tarjeta-especie">
-            <img src="https://images.unsplash.com/photo-1574063413132-355dbfd83e82?q=80&w=600" alt="Gorila de Montaña">
-            <h2>3. Gorila de Montaña</h2>
-            <p class="descripcion-educativa">
-                Habita en los bosques nublados de las montañas de África Central. Aunque los esfuerzos de conservación han logrado un leve aumento en su población, siguen amenazados por la destrucción de los bosques debido a la agricultura, las enfermedades humanas transmitidas por el contacto cercano y el comercio ilegal.
-            </p>
-        </section>
+            <article class="animal-card">
+                <img src="https://images.unsplash.com/photo-1602491453631-e2a5ad90a131?q=80&w=600" alt="Tigre de Sumatra">
+                <h3>Tigre de Sumatra</h3>
+                <p class="estado">Estado: En Peligro Crítico</p>
+                <p>Esta subespecie sobrevive únicamente en la isla indonesia de Sumatra. Se encuentra amenazado debido a la pérdida acelerada de su hábitat por la deforestación masiva.</p>
+            </article>
+
+            <article class="animal-card">
+                <img src="https://images.unsplash.com/photo-1574063413132-355dbfd83e82?q=80&w=600" alt="Gorila de Montaña">
+                <h3>Gorila de Montaña</h3>
+                <p class="estado">Estado: En Peligro</p>
+                <p>Habita en los bosques nublados de las montañas de África Central. Su población sigue en riesgo por la destrucción forestal, la caza ilegal y enfermedades humanas.</p>
+            </article>
+        </div>
     </main>
 
     <footer>
