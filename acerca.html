@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exploradores de la Naturaleza | Acerca de</title>
+    <link rel="stylesheet" href="styles/global.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">🌿 Exploradores de la Naturaleza</a>
+            </div>
+            <div class="menu-icon" id="menuIcon">
+                ☰
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="acerca.html">Acerca de</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Sección de Misión -->
+        <section class="mision-box">
+            <h2>🎯 Nuestra Misión</h2>
+            <p><strong>Exploradores de la Naturaleza</strong> es un proyecto educativo creado por dos estudiantes apasionados por el medio ambiente. Nuestra misión es concienciar sobre la importancia de conservar la biodiversidad y los ecosistemas de nuestro planeta.</p>
+            <p>Creemos que la educación ambiental es la herramienta más poderosa para inspirar cambios positivos. A través de este sitio, queremos compartir información valiosa sobre especies en peligro de extinción y motivar a las personas a tomar acción.</p>
+        </section>
+
+        <!-- Sección de Visión -->
+        <section class="mision-box">
+            <h2>👁️ Nuestra Visión</h2>
+            <p>Aspiramos a crear una comunidad de personas comprometidas con la protección de la naturaleza. Soñamos con un futuro donde los seres humanos vivan en armonía con todas las formas de vida, respetando los límites de nuestro planeta.</p>
+        </section>
+
+        <!-- Sección de Valores -->
+        <section class="mision-box">
+            <h2>💚 Nuestros Valores</h2>
+            <ul style="margin-left: 2rem;">
+                <li>🌱 <strong>Respeto</strong> por todas las formas de vida</li>
+                <li>🤝 <strong>Colaboración</strong> para lograr cambios reales</li>
+                <li>📚 <strong>Educación</strong> como base de la conciencia ambiental</li>
+                <li>🌎 <strong>Compromiso</strong> con la sostenibilidad</li>
+            </ul>
+        </section>
+
+        <!-- Quiénes somos (los dos integrantes) -->
+        <section class="mision-box">
+            <h2>👥 ¿Quiénes somos?</h2>
+            <p>Somos dos estudiantes que decidimos unir nuestros conocimientos para crear este proyecto escolar. Cada uno aporta desde su perspectiva:</p>
+            
+            <div class="equipo">
+                <div class="miembro">
+                    <div class="avatar">🌿</div>
+                    <h3>Orlando Sanches Alonzo</h3>
+                    <p>Apasionado por la biología y la conservación de especies</p>
+                </div>
+                <div class="miembro">
+                    <div class="avatar">🍃</div>
+                    <h3>Laura Marian Vazquez Fuentes</h3>
+                    <p>Experta en tecnología y comunicación ambiental</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Llamado a la acción -->
+        <section class="mision-box">
+            <h2>📢 ¡Únete a nosotros!</h2>
+            <p>Si te interesa la conservación de la naturaleza y quieres participar en jornadas de limpieza o actividades educativas, visita nuestra sección de <strong>Contacto</strong> y déjanos un mensaje. ¡Todos podemos ser exploradores de la naturaleza!</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>🍃 © 2026 Exploradores de la Naturaleza - Protegiendo la vida en la Tierra</p>
+    </footer>
+
+    <script>
+        const menuIcon = document.getElementById('menuIcon');
+        const navLinks = document.getElementById('navLinks');
+
+        menuIcon.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
